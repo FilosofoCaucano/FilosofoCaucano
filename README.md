@@ -15,7 +15,7 @@ Systems Engineer from Valle del Cauca, Colombia. I like building things that con
 
 | Project | What it is |
 |---|---|
-| [**music-machine-learning-backend**](https://github.com/FilosofoCaucano/music-machine-learning-backend) | Machine-learning notebooks on instrument audio: bombo, bandola, charango and cajón. |
+| [**Andean instrument recognition**](https://github.com/FilosofoCaucano/music-machine-learning-backend) | My [undergraduate thesis](https://hdl.handle.net/10893/38602): deep learning that identifies 12 instruments used in Andean music from audio, served through a Django API with a React [web app](https://github.com/FilosofoCaucano/music-machine-learning-frontend). |
 | [**camiones-del-sur**](https://github.com/FilosofoCaucano/camiones-del-sur) | Road-transport simulator in Python + ursina, with pure, testable game logic that runs without opening a window. |
 | [**cenit**](https://github.com/FilosofoCaucano/cenit) | Finds the two dates each year when the sun crosses the zenith over any Colombian municipality. Python desktop app + Android app. |
 | [**rackituq**](https://github.com/FilosofoCaucano/rackituq) | A programming language of my own, built in Racket. |
