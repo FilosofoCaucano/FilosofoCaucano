@@ -7,7 +7,7 @@
 Systems Engineer from Valle del Cauca, Colombia. I like building things that connect code to the physical world: sensors, data pipelines and the cloud services that hold them together.
 
 - Moving toward **AWS cloud engineering**, with a long-term goal of remote work with international teams.
-- Building a **soil telemetry node** (ESP32 → MQTT → vector database) aimed at agritech.
+- Building a [**soil telemetry node**](https://github.com/FilosofoCaucano/soil-telemetry-node), in development and simulated only ([run it in Wokwi](https://wokwi.com/projects/483531170753228801)): an ESP32 reads soil moisture, air temperature and air humidity, and publishes them as JSON over MQTT. The AWS IoT Core mode is written but not tested yet.
 - Also certified in **LoRaWAN**, **UAS (drone) piloting** and **AutoCAD 3D**.
 - Languages: Spanish (native), English (B2+), Portuguese.
 
@@ -15,7 +15,8 @@ Systems Engineer from Valle del Cauca, Colombia. I like building things that con
 
 | Project | What it is |
 |---|---|
-| [**Andean instrument recognition**](https://github.com/FilosofoCaucano/music-machine-learning-backend) | My [undergraduate thesis](https://hdl.handle.net/10893/38602): deep learning that identifies 12 instruments used in Andean music from audio, served through a Django API with a React [web app](https://github.com/FilosofoCaucano/music-machine-learning-frontend). |
+| [**Andean instrument recognition**](https://github.com/FilosofoCaucano/music-machine-learning-backend) | My [undergraduate thesis](https://hdl.handle.net/10893/38602) (Universidad del Valle, 2025): machine learning that identifies 12 instruments used in Andean music from audio, served through a Django API with a React [web app](https://github.com/FilosofoCaucano/music-machine-learning-frontend). |
+| [**TallerTech**](https://github.com/FilosofoCaucano/TallerTech) | Auto repair shop management: customers, vehicles, appointments, inspections and invoicing. FastAPI, React and PostgreSQL. University project built together with Ricardo. |
 | [**camiones-del-sur**](https://github.com/FilosofoCaucano/camiones-del-sur) | Road-transport simulator in Python + ursina, with pure, testable game logic that runs without opening a window. |
 | [**cenit**](https://github.com/FilosofoCaucano/cenit) | Finds the two dates each year when the sun crosses the zenith over any Colombian municipality. Python desktop app + Android app. |
 | [**rackituq**](https://github.com/FilosofoCaucano/rackituq) | A programming language of my own, built in Racket. |
