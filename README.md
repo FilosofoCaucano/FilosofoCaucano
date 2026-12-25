@@ -22,16 +22,20 @@ I'm a systems engineer from Valle del Cauca, Colombia. I like building things th
     <td width="50%" valign="top"><a href="https://github.com/FilosofoCaucano/music-machine-learning-backend"><img src="assets/music-machine-learning-backend.jpg" alt="Andean instrument recognition"></a><br>My <a href="https://hdl.handle.net/10893/38602">undergraduate thesis</a>: 97% accuracy telling 12 instruments apart. <a href="https://filosofocaucano.github.io/music-machine-learning-frontend/">Try it in the browser</a>. TensorFlow, Django, <a href="https://github.com/FilosofoCaucano/music-machine-learning-frontend">React</a>.</td>
   </tr>
   <tr>
+    <td valign="top"><a href="https://colombiasepuebla.com/"><img src="assets/colombia-se-puebla.jpg" alt="Colombia se puebla"></a><br>A map where the 1,122 municipalities of Colombia light up in the year each one was founded, with the source of every date. <a href="https://colombiasepuebla.com/">Open the map</a>. JavaScript, Canvas, Wikidata.</td>
     <td valign="top"><a href="https://github.com/FilosofoCaucano/carga-brava"><img src="assets/carga-brava.jpg" alt="Carga Brava"></a><br>A truck game from the coffee hills of Valle del Cauca to the Pacific. <a href="https://filosofocaucano.github.io/carga-brava/">Play it in the browser</a> or <a href="https://github.com/FilosofoCaucano/carga-brava/releases">on Android</a>. Godot 4.</td>
+  </tr>
+  <tr>
     <td valign="top"><a href="https://github.com/FilosofoCaucano/TallerTech"><img src="assets/TallerTech.jpg" alt="TallerTech"></a><br>Management for auto repair shops, built with Ricardo at university. FastAPI, React, PostgreSQL.</td>
-  </tr>
-  <tr>
     <td valign="top"><a href="https://github.com/FilosofoCaucano/cenit"><img src="assets/cenit.jpg" alt="Cenit"></a><br>The two days a year when the sun passes overhead in each Colombian town. <a href="https://filosofocaucano.github.io/cenit/">Open it in the browser</a> or <a href="https://github.com/FilosofoCaucano/cenit/releases/latest">install it</a> on Android, Windows or Linux. JavaScript, Python.</td>
-    <td valign="top"><a href="https://github.com/FilosofoCaucano/camiones-del-sur"><img src="assets/camiones-del-sur.jpg" alt="Camiones del sur"></a><br>A road-transport game whose rules can be tested without opening a window. <a href="https://github.com/FilosofoCaucano/camiones-del-sur/releases/latest">Download it for Windows</a>. Python, ursina.</td>
   </tr>
   <tr>
+    <td valign="top"><a href="https://github.com/FilosofoCaucano/camiones-del-sur"><img src="assets/camiones-del-sur.jpg" alt="Camiones del sur"></a><br>A road-transport game whose rules can be tested without opening a window. <a href="https://github.com/FilosofoCaucano/camiones-del-sur/releases/latest">Download it for Windows</a>. Python, ursina.</td>
     <td valign="top"><a href="https://github.com/FilosofoCaucano/rackituq"><img src="assets/rackituq.jpg" alt="Rackituq"></a><br>A programming language of my own, inspired by Greenlandic. Racket.</td>
+  </tr>
+  <tr>
     <td valign="top"><a href="https://github.com/FilosofoCaucano/fruta-tienda"><img src="assets/fruta-tienda.jpg" alt="Fruta tienda"></a><br>Inventory for a fruit shop. Spring Boot, MySQL, Angular.</td>
+    <td valign="top"><a href="https://github.com/FilosofoCaucano/customer-loyalty-desktop"><img src="assets/customer-loyalty-desktop.jpg" alt="Customer loyalty desktop"></a><br>Loyalty cards for a vehicle workshop: type the plate and the card gets a stamp. <a href="https://github.com/FilosofoCaucano/customer-loyalty-desktop/releases/latest">Download it for Windows</a>. Python, PyQt5, SQLite.</td>
   </tr>
 </table>
 
