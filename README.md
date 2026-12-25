@@ -1,46 +1,38 @@
-<p align="center">
-  <img src="assets/banner-dia.svg" alt="Willian David Correa · FilosofoCaucano · Systems Engineer · AWS Cloud" width="100%">
-</p>
+<a href="https://main.dvp96gnnlun1.amplifyapp.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/valley-night.jpg">
+    <img src="assets/valley-day.jpg" alt="Willian David Correa, systems engineer. A low-poly valley with a village, wax palms, a chiva bus and a snow-capped volcano." width="100%">
+  </picture>
+</a>
 
-## About
+I'm a systems engineer from Valle del Cauca, Colombia. I like building things that connect code to the physical world: sensors, data and the cloud services that hold them together.
 
-Systems Engineer from Valle del Cauca, Colombia. I like building things that connect code to the physical world: sensors, data pipelines and the cloud services that hold them together.
+- I'm moving toward **AWS cloud engineering**, and I want to work remotely with international teams.
+- Right now I'm building a [soil telemetry node](https://github.com/FilosofoCaucano/soil-telemetry-node) that sends its readings to AWS. It's simulated for now, and you can [run it in Wokwi](https://wokwi.com/projects/483531170753228801).
+- I'm also certified in **LoRaWAN**, **drone (UAS) piloting** and **AutoCAD 3D**.
+- I speak Spanish (native), English (B2+) and some Portuguese.
 
-- Moving toward **AWS cloud engineering**, with a long-term goal of remote work with international teams.
-- Building a [**soil telemetry node**](https://github.com/FilosofoCaucano/soil-telemetry-node), in development and simulated only ([run it in Wokwi](https://wokwi.com/projects/483531170753228801)): an ESP32 reads soil moisture, air temperature and air humidity, and publishes them as JSON over MQTT. The AWS IoT Core mode is written but not tested yet.
-- Also certified in **LoRaWAN**, **UAS (drone) piloting** and **AutoCAD 3D**.
-- Languages: Spanish (native), English (B2+), Portuguese.
+**[Portfolio](https://main.dvp96gnnlun1.amplifyapp.com)** · **[Portafolio en español](https://main.dvp96gnnlun1.amplifyapp.com/es.html)** · **[LinkedIn](https://www.linkedin.com/in/willian-david-correa-valencia-595247271/)**
 
-## Featured projects
+## Projects
 
-| Project | What it is |
-|---|---|
-| [**Andean instrument recognition**](https://github.com/FilosofoCaucano/music-machine-learning-backend) | My [undergraduate thesis](https://hdl.handle.net/10893/38602) (Universidad del Valle, 2025): machine learning that identifies 12 instruments used in Andean music from audio, served through a Django API with a React [web app](https://github.com/FilosofoCaucano/music-machine-learning-frontend). |
-| [**carga-brava**](https://github.com/FilosofoCaucano/carga-brava) | Cargo-truck simulator set in the mountains of Valle del Cauca, made with Godot 4: open map, custom truck physics and a world built in code. [Play it in the browser](https://filosofocaucano.github.io/carga-brava/) or [download the Android app](https://github.com/FilosofoCaucano/carga-brava/releases). |
-| [**TallerTech**](https://github.com/FilosofoCaucano/TallerTech) | Auto repair shop management: customers, vehicles, appointments, inspections and invoicing. FastAPI, React and PostgreSQL. University project built together with Ricardo. |
-| [**camiones-del-sur**](https://github.com/FilosofoCaucano/camiones-del-sur) | Road-transport simulator in Python + ursina, with pure, testable game logic that runs without opening a window. |
-| [**cenit**](https://github.com/FilosofoCaucano/cenit) | Finds the two dates each year when the sun crosses the zenith over any Colombian municipality. Python desktop app + Android app. |
-| [**rackituq**](https://github.com/FilosofoCaucano/rackituq) | A programming language of my own, built in Racket. |
-| [**fruta-tienda**](https://github.com/FilosofoCaucano/fruta-tienda) | Fruit shop built with Spring Boot and Angular. |
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/FilosofoCaucano/soil-telemetry-node"><img src="assets/soil-telemetry-node.jpg" alt="Soil telemetry node"></a><br>Reads soil and air, and sends the data over MQTT. In development, simulated only. ESP32, AWS IoT Core, DynamoDB.</td>
+    <td width="50%" valign="top"><a href="https://github.com/FilosofoCaucano/music-machine-learning-backend"><img src="assets/music-machine-learning-backend.jpg" alt="Andean instrument recognition"></a><br>My <a href="https://hdl.handle.net/10893/38602">undergraduate thesis</a>: 97% accuracy telling 12 instruments apart. TensorFlow, Django, <a href="https://github.com/FilosofoCaucano/music-machine-learning-frontend">React</a>.</td>
+  </tr>
+  <tr>
+    <td valign="top"><a href="https://github.com/FilosofoCaucano/carga-brava"><img src="assets/carga-brava.jpg" alt="Carga Brava"></a><br>A truck game in the mountains of Valle del Cauca. <a href="https://filosofocaucano.github.io/carga-brava/">Play it in the browser</a> or <a href="https://github.com/FilosofoCaucano/carga-brava/releases">on Android</a>. Godot 4.</td>
+    <td valign="top"><a href="https://github.com/FilosofoCaucano/TallerTech"><img src="assets/TallerTech.jpg" alt="TallerTech"></a><br>Management for auto repair shops, built with Ricardo at university. FastAPI, React, PostgreSQL.</td>
+  </tr>
+  <tr>
+    <td valign="top"><a href="https://github.com/FilosofoCaucano/cenit"><img src="assets/cenit.jpg" alt="Cenit"></a><br>The two days a year when the sun passes overhead in each Colombian town. Python, for Windows and Linux.</td>
+    <td valign="top"><a href="https://github.com/FilosofoCaucano/camiones-del-sur"><img src="assets/camiones-del-sur.jpg" alt="Camiones del sur"></a><br>A road-transport game whose rules can be tested without opening a window. Python, ursina.</td>
+  </tr>
+  <tr>
+    <td valign="top"><a href="https://github.com/FilosofoCaucano/rackituq"><img src="assets/rackituq.jpg" alt="Rackituq"></a><br>A programming language of my own, inspired by Greenlandic. Racket.</td>
+    <td valign="top"><a href="https://github.com/FilosofoCaucano/fruta-tienda"><img src="assets/fruta-tienda.jpg" alt="Fruta tienda"></a><br>Inventory for a fruit shop. Spring Boot, MySQL, Angular.</td>
+  </tr>
+</table>
 
-More screenshots and links in my [**portfolio**](https://main.dvp96gnnlun1.amplifyapp.com) ([en español](https://main.dvp96gnnlun1.amplifyapp.com/es.html)).
-
-## Stack
-
-<p>
-  <img src="https://img.shields.io/badge/Python-446E2E?style=flat-square&logo=python&logoColor=FDF6E3" alt="Python">
-  <img src="https://img.shields.io/badge/FastAPI-446E2E?style=flat-square&logo=fastapi&logoColor=FDF6E3" alt="FastAPI">
-  <img src="https://img.shields.io/badge/React-2B3225?style=flat-square&logo=react&logoColor=FDF6E3" alt="React">
-  <img src="https://img.shields.io/badge/PostgreSQL-2B3225?style=flat-square&logo=postgresql&logoColor=FDF6E3" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/AWS-AD7B4E?style=flat-square&logo=amazonwebservices&logoColor=FDF6E3" alt="AWS">
-  <img src="https://img.shields.io/badge/Docker-2B3225?style=flat-square&logo=docker&logoColor=FDF6E3" alt="Docker">
-  <img src="https://img.shields.io/badge/MQTT-AD7B4E?style=flat-square&logo=mqtt&logoColor=FDF6E3" alt="MQTT">
-  <img src="https://img.shields.io/badge/Godot-446E2E?style=flat-square&logo=godotengine&logoColor=FDF6E3" alt="Godot">
-  <img src="https://img.shields.io/badge/ESP32-446E2E?style=flat-square&logo=espressif&logoColor=FDF6E3" alt="ESP32">
-</p>
-
-## Contact
-
-Open to remote cloud and IoT roles. The best way to reach me is LinkedIn.
-
-<a href="https://www.linkedin.com/in/willian-david-correa-valencia-595247271/"><img src="https://img.shields.io/badge/LinkedIn-Willian_David_Correa-446E2E?style=flat-square&logo=linkedin&logoColor=FDF6E3" alt="LinkedIn: Willian David Correa"></a>
+I work with Python, FastAPI, React, PostgreSQL, AWS, Docker, MQTT and Godot. I'm open to remote cloud and IoT roles, and the best way to reach me is [LinkedIn](https://www.linkedin.com/in/willian-david-correa-valencia-595247271/).
