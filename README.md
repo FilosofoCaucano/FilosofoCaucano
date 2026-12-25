@@ -19,15 +19,15 @@ I'm a systems engineer from Valle del Cauca, Colombia. I like building things th
 <table>
   <tr>
     <td width="50%" valign="top"><a href="https://github.com/FilosofoCaucano/soil-telemetry-node"><img src="assets/soil-telemetry-node.jpg" alt="Soil telemetry node"></a><br>Reads soil and air, and sends the data over MQTT. In development, simulated only. ESP32, AWS IoT Core, DynamoDB.</td>
-    <td width="50%" valign="top"><a href="https://github.com/FilosofoCaucano/music-machine-learning-backend"><img src="assets/music-machine-learning-backend.jpg" alt="Andean instrument recognition"></a><br>My <a href="https://hdl.handle.net/10893/38602">undergraduate thesis</a>: 97% accuracy telling 12 instruments apart. TensorFlow, Django, <a href="https://github.com/FilosofoCaucano/music-machine-learning-frontend">React</a>.</td>
+    <td width="50%" valign="top"><a href="https://github.com/FilosofoCaucano/music-machine-learning-backend"><img src="assets/music-machine-learning-backend.jpg" alt="Andean instrument recognition"></a><br>My <a href="https://hdl.handle.net/10893/38602">undergraduate thesis</a>: 97% accuracy telling 12 instruments apart. <a href="https://filosofocaucano.github.io/music-machine-learning-frontend/">Try it in the browser</a>. TensorFlow, Django, <a href="https://github.com/FilosofoCaucano/music-machine-learning-frontend">React</a>.</td>
   </tr>
   <tr>
-    <td valign="top"><a href="https://github.com/FilosofoCaucano/carga-brava"><img src="assets/carga-brava.jpg" alt="Carga Brava"></a><br>A truck game in the mountains of Valle del Cauca. <a href="https://filosofocaucano.github.io/carga-brava/">Play it in the browser</a> or <a href="https://github.com/FilosofoCaucano/carga-brava/releases">on Android</a>. Godot 4.</td>
+    <td valign="top"><a href="https://github.com/FilosofoCaucano/carga-brava"><img src="assets/carga-brava.jpg" alt="Carga Brava"></a><br>A truck game from the coffee hills of Valle del Cauca to the Pacific. <a href="https://filosofocaucano.github.io/carga-brava/">Play it in the browser</a> or <a href="https://github.com/FilosofoCaucano/carga-brava/releases">on Android</a>. Godot 4.</td>
     <td valign="top"><a href="https://github.com/FilosofoCaucano/TallerTech"><img src="assets/TallerTech.jpg" alt="TallerTech"></a><br>Management for auto repair shops, built with Ricardo at university. FastAPI, React, PostgreSQL.</td>
   </tr>
   <tr>
-    <td valign="top"><a href="https://github.com/FilosofoCaucano/cenit"><img src="assets/cenit.jpg" alt="Cenit"></a><br>The two days a year when the sun passes overhead in each Colombian town. Python, for Windows and Linux.</td>
-    <td valign="top"><a href="https://github.com/FilosofoCaucano/camiones-del-sur"><img src="assets/camiones-del-sur.jpg" alt="Camiones del sur"></a><br>A road-transport game whose rules can be tested without opening a window. Python, ursina.</td>
+    <td valign="top"><a href="https://github.com/FilosofoCaucano/cenit"><img src="assets/cenit.jpg" alt="Cenit"></a><br>The two days a year when the sun passes overhead in each Colombian town. <a href="https://filosofocaucano.github.io/cenit/">Open it in the browser</a> or <a href="https://github.com/FilosofoCaucano/cenit/releases/latest">install it</a> on Android, Windows or Linux. JavaScript, Python.</td>
+    <td valign="top"><a href="https://github.com/FilosofoCaucano/camiones-del-sur"><img src="assets/camiones-del-sur.jpg" alt="Camiones del sur"></a><br>A road-transport game whose rules can be tested without opening a window. <a href="https://github.com/FilosofoCaucano/camiones-del-sur/releases/latest">Download it for Windows</a>. Python, ursina.</td>
   </tr>
   <tr>
     <td valign="top"><a href="https://github.com/FilosofoCaucano/rackituq"><img src="assets/rackituq.jpg" alt="Rackituq"></a><br>A programming language of my own, inspired by Greenlandic. Racket.</td>
