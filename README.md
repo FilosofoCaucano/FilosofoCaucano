@@ -8,7 +8,7 @@
 I'm a systems engineer from Valle del Cauca, Colombia. I like building things that connect code to the physical world: sensors, data and the cloud services that hold them together.
 
 - I'm moving toward **AWS cloud engineering**, and I want to work remotely with international teams.
-- Right now I'm building a [soil telemetry node](https://github.com/FilosofoCaucano/soil-telemetry-node) that sends its readings to AWS. It's simulated for now, and you can [run it in Wokwi](https://wokwi.com/projects/483531170753228801).
+- Right now I'm building a [soil telemetry node](https://github.com/FilosofoCaucano/soil-telemetry-node) for AWS IoT Core. The sensors are simulated and the AWS side isn't tested yet, but you can already [run it in Wokwi](https://wokwi.com/projects/483531170753228801).
 - I'm also certified in **LoRaWAN**, **drone (UAS) piloting** and **AutoCAD 3D**.
 - I speak Spanish (native), English (B2+) and some Portuguese.
 
