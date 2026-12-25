@@ -12,7 +12,7 @@ I'm a systems engineer from Valle del Cauca, Colombia. I like building things th
 - I'm also certified in **LoRaWAN**, **drone (UAS) piloting** and **AutoCAD 3D**.
 - I speak Spanish (native), English (B2+) and some Portuguese.
 
-**[Portfolio](https://main.dvp96gnnlun1.amplifyapp.com)** · **[Portafolio en español](https://main.dvp96gnnlun1.amplifyapp.com/es.html)** · **[LinkedIn](https://www.linkedin.com/in/willian-david-correa-valencia-595247271/)**
+**[Portfolio](https://main.dvp96gnnlun1.amplifyapp.com)** · **[Portafolio en español](https://main.dvp96gnnlun1.amplifyapp.com/es.html)** · **[Portfólio em português](https://main.dvp96gnnlun1.amplifyapp.com/pt.html)** · **[LinkedIn](https://www.linkedin.com/in/willian-david-correa-valencia-595247271/)**
 
 ## Projects
 
