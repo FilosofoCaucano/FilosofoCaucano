@@ -18,6 +18,9 @@ I'm a systems engineer from Valle del Cauca, Colombia. I like building things th
 
 <table>
   <tr>
+    <td colspan="2" valign="top"><a href="https://filosofocaucano.github.io/creciente/?lang=en"><img src="assets/creciente.jpg" alt="Creciente: a low-poly model of a river over the road, with the hospital on the other side" width="100%"></a><br>Six real floods over today's Valle del Cauca, and who would lose the road to the emergency room if the 2011 water came back. <a href="https://filosofocaucano.github.io/creciente/?lang=en">Open the map</a>, read <a href="https://main.dvp96gnnlun1.amplifyapp.com/projects/creciente.html">the story</a> or see <a href="https://github.com/FilosofoCaucano/creciente">the code</a>. PostGIS, pgRouting, Python, FastAPI, MapLibre, QGIS.</td>
+  </tr>
+  <tr>
     <td width="50%" valign="top"><a href="https://github.com/FilosofoCaucano/soil-telemetry-node"><img src="assets/soil-telemetry-node.jpg" alt="Soil telemetry node"></a><br>Reads soil and air, and sends the data over MQTT. In development, simulated only. ESP32, AWS IoT Core, DynamoDB.</td>
     <td width="50%" valign="top"><a href="https://github.com/FilosofoCaucano/music-machine-learning-backend"><img src="assets/music-machine-learning-backend.jpg" alt="Andean instrument recognition"></a><br>My <a href="https://hdl.handle.net/10893/38602">undergraduate thesis</a>: 97% accuracy telling 12 instruments apart. <a href="https://filosofocaucano.github.io/music-machine-learning-frontend/">Try it in the browser</a>. TensorFlow, Django, <a href="https://github.com/FilosofoCaucano/music-machine-learning-frontend">React</a>.</td>
   </tr>
